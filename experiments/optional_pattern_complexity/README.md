@@ -1,0 +1,1 @@
+﻿Optional 5-node motif stress test not run. It is deferred because this project currently defines and verifies only the primary 4-node labeled cycle; implementing a separate generator and planted-occurrence verifier would exceed the required current experiment scope.

@@ -1,0 +1,42 @@
+{
+  "final_configuration": {
+    "alpha": 0.75,
+    "role_sample_exponent": 0.65,
+    "role_sample_multiplier": 3.0,
+    "min_role_coverage": 0.5,
+    "coverage_activation_threshold": 250,
+    "trials": 20
+  },
+  "heldout_50_200": {
+    "recall": 0.9896682353105933,
+    "planted_recall": 0.9870370370370369,
+    "precision": 1.0,
+    "runtime_sec": 0.19732947445785007,
+    "candidates": 292283.2555555556,
+    "note": "Threshold inactive because D<=n<=200<250; identical to confirmed multiplier-3 configuration."
+  },
+  "fresh_n300": {
+    "domain_adaptive_recall": 0.9432086725649155,
+    "color_recall": 0.8754365182490936,
+    "runtime_reduction_vs_color_pct": 61.599013036813844,
+    "candidate_reduction_vs_color_pct": 49.710643194396674
+  },
+  "fresh_hard_n400": {
+    "domain_adaptive_recall": 0.9714,
+    "color_recall": 0.8458,
+    "runtime_reduction_vs_color_pct": 56.97259202501835,
+    "candidate_reduction_vs_color_pct": 44.05986079341701
+  },
+  "fresh_hard_n800": {
+    "domain_adaptive_recall": 0.9775,
+    "color_recall": 0.8749,
+    "runtime_reduction_vs_color_pct": 55.1034911230504,
+    "candidate_reduction_vs_color_pct": 42.92355046023652
+  },
+  "n1000_exploratory_recall": {
+    "ER_degree8": 1.0,
+    "BA_degree8": 0.991,
+    "ER_degree12": 0.919,
+    "BA_degree12": 0.992
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "exploratory_large_n_stress_test",
+  "configuration": {
+    "confirmed_adaptive": {"alpha": 0.75, "role_sample_exponent": 0.65, "role_sample_multiplier": 3.0, "trials": 20},
+    "labels": {"friend": 0.3333333333333333, "coworker": 0.3333333333333333, "family": 0.3333333333333333},
+    "target_average_degrees": [8, 12],
+    "graph_models": ["erdos_renyi", "barabasi_albert"]
+  },
+  "three_seed_aggregates": [
+    {"graph_model":"erdos_renyi","target_average_degree":8,"n":200,"color_recall":0.866,"confirmed_adaptive_recall":0.953,"exact_runtime_sec":0.093,"confirmed_adaptive_runtime_sec":0.240},
+    {"graph_model":"erdos_renyi","target_average_degree":8,"n":400,"color_recall":0.826,"confirmed_adaptive_recall":0.628,"exact_runtime_sec":0.373,"confirmed_adaptive_runtime_sec":0.540},
+    {"graph_model":"erdos_renyi","target_average_degree":8,"n":800,"color_recall":0.854,"confirmed_adaptive_recall":0.273,"exact_runtime_sec":1.655,"confirmed_adaptive_runtime_sec":1.217},
+    {"graph_model":"erdos_renyi","target_average_degree":12,"n":200,"color_recall":0.858,"confirmed_adaptive_recall":0.870,"exact_runtime_sec":0.213,"confirmed_adaptive_runtime_sec":0.405},
+    {"graph_model":"erdos_renyi","target_average_degree":12,"n":400,"color_recall":0.844,"confirmed_adaptive_recall":0.610,"exact_runtime_sec":0.884,"confirmed_adaptive_runtime_sec":0.855},
+    {"graph_model":"erdos_renyi","target_average_degree":12,"n":800,"color_recall":0.874,"confirmed_adaptive_recall":0.294,"exact_runtime_sec":3.637,"confirmed_adaptive_runtime_sec":1.831},
+    {"graph_model":"barabasi_albert","target_average_degree":8,"n":200,"color_recall":0.829,"confirmed_adaptive_recall":0.980,"exact_runtime_sec":0.112,"confirmed_adaptive_runtime_sec":0.298},
+    {"graph_model":"barabasi_albert","target_average_degree":8,"n":400,"color_recall":0.852,"confirmed_adaptive_recall":0.873,"exact_runtime_sec":0.452,"confirmed_adaptive_runtime_sec":0.627},
+    {"graph_model":"barabasi_albert","target_average_degree":8,"n":800,"color_recall":0.878,"confirmed_adaptive_recall":0.561,"exact_runtime_sec":1.929,"confirmed_adaptive_runtime_sec":1.382},
+    {"graph_model":"barabasi_albert","target_average_degree":12,"n":200,"color_recall":0.861,"confirmed_adaptive_recall":0.959,"exact_runtime_sec":0.287,"confirmed_adaptive_runtime_sec":0.561},
+    {"graph_model":"barabasi_albert","target_average_degree":12,"n":400,"color_recall":0.871,"confirmed_adaptive_recall":0.722,"exact_runtime_sec":1.226,"confirmed_adaptive_runtime_sec":1.142},
+    {"graph_model":"barabasi_albert","target_average_degree":12,"n":800,"color_recall":0.869,"confirmed_adaptive_recall":0.447,"exact_runtime_sec":5.071,"confirmed_adaptive_runtime_sec":2.558}
+  ],
+  "n1000_single_seed_rerun": [
+    {"graph_model":"erdos_renyi","target_average_degree":8,"n":1000,"confirmed_adaptive_recall":0.2750,"exact_runtime_sec":2.439,"confirmed_adaptive_runtime_sec":1.659,"exact_candidates":8381582,"confirmed_adaptive_candidates":2997608},
+    {"graph_model":"erdos_renyi","target_average_degree":12,"n":1000,"confirmed_adaptive_recall":0.2067,"exact_runtime_sec":5.540,"confirmed_adaptive_runtime_sec":2.424,"exact_candidates":19950457,"confirmed_adaptive_candidates":4693885},
+    {"graph_model":"barabasi_albert","target_average_degree":8,"n":1000,"confirmed_adaptive_recall":0.4606,"exact_runtime_sec":3.476,"confirmed_adaptive_runtime_sec":1.995,"exact_candidates":11878144,"confirmed_adaptive_candidates":4012907},
+    {"graph_model":"barabasi_albert","target_average_degree":12,"n":1000,"confirmed_adaptive_recall":0.3875,"exact_runtime_sec":8.917,"confirmed_adaptive_runtime_sec":3.288,"exact_candidates":30876552,"confirmed_adaptive_candidates":7282696}
+  ],
+  "interpretation": "The confirmed multiplier-3 configuration is highly accurate in the validated 50-200 regime, but its fixed sublinear sampling rule does not preserve high recall as n grows. Runtime crossovers appear in larger regimes, but they coincide with substantial recall loss. No high-quality crossover (adaptive faster than exact while recall remains >=0.95) was established in this exploratory stress test."
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "factor": "alpha",
+    "parameter_value": 0.0,
+    "recall": 0.8876564532687851,
+    "runtime": 0.18306225543427798,
+    "candidates": 212981.33333333334,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "alpha",
+    "parameter_value": 0.25,
+    "recall": 0.9031420518229969,
+    "runtime": 0.18873020831961185,
+    "candidates": 220508.20833333334,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "alpha",
+    "parameter_value": 0.5,
+    "recall": 0.9171206165452657,
+    "runtime": 0.18997530549919853,
+    "candidates": 225581.83333333334,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "alpha",
+    "parameter_value": 0.75,
+    "recall": 0.9159735463510018,
+    "runtime": 0.19442106801499096,
+    "candidates": 233451.375,
+    "pareto_candidates": false,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "alpha",
+    "parameter_value": 1.0,
+    "recall": 0.9337430794755692,
+    "runtime": 0.19841193473742655,
+    "candidates": 239829.98611111112,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "role_sample_exponent",
+    "parameter_value": 0.5,
+    "recall": 0.38302380778236933,
+    "runtime": 0.06736103617327495,
+    "candidates": 26783.666666666668,
+    "pareto_candidates": true,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "role_sample_exponent",
+    "parameter_value": 0.6,
+    "recall": 0.7408395347117127,
+    "runtime": 0.12118224169696784,
+    "candidates": 107742.61111111111,
+    "pareto_candidates": true,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "role_sample_exponent",
+    "parameter_value": 0.65,
+    "recall": 0.9159735463510018,
+    "runtime": 0.1951622777980649,
+    "candidates": 233451.375,
+    "pareto_candidates": false,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "role_sample_exponent",
+    "parameter_value": 0.7,
+    "recall": 0.9940177038898788,
+    "runtime": 0.3445719445072528,
+    "candidates": 526513.3611111111,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "role_sample_exponent",
+    "parameter_value": 0.8,
+    "recall": 1.0,
+    "runtime": 1.5367517236801278,
+    "candidates": 2873254.5555555555,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "role_sample_multiplier",
+    "parameter_value": 1.5,
+    "recall": 0.4644376641035166,
+    "runtime": 0.08008796805774586,
+    "candidates": 48882.930555555555,
+    "pareto_candidates": true,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "role_sample_multiplier",
+    "parameter_value": 2.0,
+    "recall": 0.7589981408876835,
+    "runtime": 0.1237912013893947,
+    "candidates": 115708.27777777778,
+    "pareto_candidates": true,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "role_sample_multiplier",
+    "parameter_value": 2.5,
+    "recall": 0.9159735463510018,
+    "runtime": 0.1912722846803566,
+    "candidates": 233451.375,
+    "pareto_candidates": false,
+    "pareto_runtime": false
+  },
+  {
+    "factor": "role_sample_multiplier",
+    "parameter_value": 3.0,
+    "recall": 0.9832502666671896,
+    "runtime": 0.2874884389521968,
+    "candidates": 420928.6111111111,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "role_sample_multiplier",
+    "parameter_value": 3.5,
+    "recall": 0.9987182654680458,
+    "runtime": 0.4363435249930869,
+    "candidates": 704603.9583333334,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "trials",
+    "parameter_value": 5,
+    "recall": 0.6422345105333238,
+    "runtime": 0.049970273575228125,
+    "candidates": 59107.166666666664,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "trials",
+    "parameter_value": 10,
+    "recall": 0.7955290749898128,
+    "runtime": 0.09126523058188872,
+    "candidates": 117170.25,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "trials",
+    "parameter_value": 20,
+    "recall": 0.9159735463510018,
+    "runtime": 0.18893832630581325,
+    "candidates": 233451.375,
+    "pareto_candidates": false,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "trials",
+    "parameter_value": 30,
+    "recall": 0.9625739393549269,
+    "runtime": 0.27542138195389676,
+    "candidates": 349777.31944444444,
+    "pareto_candidates": true,
+    "pareto_runtime": true
+  },
+  {
+    "factor": "trials",
+    "parameter_value": 40,
+    "recall": 0.9806047510565075,
+    "runtime": 0.36028801528219545,
+    "candidates": 466664.125,
+    "pareto_candidates": false,
+    "pareto_runtime": false
+  }
+]

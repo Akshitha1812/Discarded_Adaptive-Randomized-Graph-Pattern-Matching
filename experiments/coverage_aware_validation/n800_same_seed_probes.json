@@ -1,0 +1,58 @@
+[
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 800,
+    "seed": 646001,
+    "exact_time_sec": 1.4854950930002815,
+    "exact_matches": 38,
+    "color_time_sec": 10.076053144999605,
+    "color_recall": 0.8421052631578947,
+    "color_candidates": 23449155,
+    "coverage50_time_sec": 3.919170827999551,
+    "coverage50_recall": 0.9473684210526315,
+    "coverage50_candidates": 10428517
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 800,
+    "seed": 646002,
+    "exact_time_sec": 1.8880412170001364,
+    "exact_matches": 252,
+    "color_time_sec": 10.788379042000088,
+    "color_recall": 0.8690476190476191,
+    "color_candidates": 24967021,
+    "coverage50_time_sec": 4.943894776000889,
+    "coverage50_recall": 0.996031746031746,
+    "coverage50_candidates": 14458969
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 800,
+    "seed": 646003,
+    "exact_time_sec": 3.3659786010011885,
+    "exact_matches": 116,
+    "color_time_sec": 19.953294332999576,
+    "color_recall": 0.896551724137931,
+    "color_candidates": 43406812,
+    "coverage50_time_sec": 7.533317736000754,
+    "coverage50_recall": 0.9482758620689655,
+    "coverage50_candidates": 20942406
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 800,
+    "seed": 646004,
+    "exact_time_sec": 5.034804843999154,
+    "exact_matches": 1193,
+    "color_time_sec": 25.116500747000828,
+    "color_recall": 0.8767812238055323,
+    "color_candidates": 53545345,
+    "coverage50_time_sec": 11.261071420000007,
+    "coverage50_recall": 0.9882648784576697,
+    "coverage50_candidates": 34781995
+  }
+]

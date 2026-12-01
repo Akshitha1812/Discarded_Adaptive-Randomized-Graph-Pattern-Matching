@@ -1,0 +1,610 @@
+[
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 958681,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.5245466100000158,
+    "candidates_examined": 814997,
+    "domains": [
+      267,
+      269,
+      269,
+      267
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 958681,
+    "method": "color_coding",
+    "recall": 0.9024390243902439,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 3.413688161000209,
+    "candidates_examined": 3542691,
+    "domains": [
+      267,
+      269,
+      269,
+      267
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 958681,
+    "method": "adaptive_confirmed",
+    "recall": 0.8048780487804879,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 0.4984609910002291,
+    "candidates_examined": 949919,
+    "domains": [
+      267,
+      269,
+      269,
+      267
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 958681,
+    "method": "adaptive_domain250",
+    "recall": 0.9512195121951219,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.9340899660001014,
+    "candidates_examined": 1607151,
+    "domains": [
+      267,
+      269,
+      269,
+      267
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1058684,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.2763848849999704,
+    "candidates_examined": 793934,
+    "domains": [
+      264,
+      265,
+      265,
+      264
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1058684,
+    "method": "color_coding",
+    "recall": 0.8787878787878788,
+    "planted_recall": 0.3333333333333333,
+    "precision": 1.0,
+    "time_sec": 2.082798701000229,
+    "candidates_examined": 3525928,
+    "domains": [
+      264,
+      265,
+      265,
+      264
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1058684,
+    "method": "adaptive_confirmed",
+    "recall": 0.8181818181818182,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.5590224940001463,
+    "candidates_examined": 949884,
+    "domains": [
+      264,
+      265,
+      265,
+      264
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1058684,
+    "method": "adaptive_domain250",
+    "recall": 0.9696969696969697,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.8520382169999721,
+    "candidates_examined": 1593254,
+    "domains": [
+      264,
+      265,
+      265,
+      264
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 962681,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.5983288590000484,
+    "candidates_examined": 1701830,
+    "domains": [
+      293,
+      287,
+      287,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 962681,
+    "method": "color_coding",
+    "recall": 0.8679245283018868,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 3.7127332909999495,
+    "candidates_examined": 6041339,
+    "domains": [
+      293,
+      287,
+      287,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 962681,
+    "method": "adaptive_confirmed",
+    "recall": 0.839622641509434,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 0.7852508119999584,
+    "candidates_examined": 1564844,
+    "domains": [
+      293,
+      287,
+      287,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 962681,
+    "method": "adaptive_domain250",
+    "recall": 0.9528301886792453,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 1.5892782089999855,
+    "candidates_examined": 3048960,
+    "domains": [
+      293,
+      287,
+      287,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1062684,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.559235974999865,
+    "candidates_examined": 1671285,
+    "domains": [
+      293,
+      289,
+      289,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1062684,
+    "method": "color_coding",
+    "recall": 0.8872180451127819,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 3.4194665240001996,
+    "candidates_examined": 6095765,
+    "domains": [
+      293,
+      289,
+      289,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1062684,
+    "method": "adaptive_confirmed",
+    "recall": 0.7518796992481203,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.7741732730000876,
+    "candidates_examined": 1577920,
+    "domains": [
+      293,
+      289,
+      289,
+      293
+    ]
+  },
+  {
+    "graph_model": "erdos_renyi",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1062684,
+    "method": "adaptive_domain250",
+    "recall": 0.9398496240601504,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 1.3900858909996714,
+    "candidates_examined": 3013597,
+    "domains": [
+      293,
+      289,
+      289,
+      293
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 959044,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.3306936180001685,
+    "candidates_examined": 903550,
+    "domains": [
+      238,
+      238,
+      238,
+      238
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 959044,
+    "method": "color_coding",
+    "recall": 0.8759124087591241,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 2.0263439160003145,
+    "candidates_examined": 3279484,
+    "domains": [
+      238,
+      238,
+      238,
+      238
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 959044,
+    "method": "adaptive_confirmed",
+    "recall": 0.9051094890510949,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.6186964419998731,
+    "candidates_examined": 1241308,
+    "domains": [
+      238,
+      238,
+      238,
+      238
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 0,
+    "seed": 959044,
+    "method": "adaptive_domain250",
+    "recall": 0.9051094890510949,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.5875679410000885,
+    "candidates_examined": 1241308,
+    "domains": [
+      238,
+      238,
+      238,
+      238
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1059047,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.3582373950002875,
+    "candidates_examined": 1002076,
+    "domains": [
+      240,
+      239,
+      239,
+      240
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1059047,
+    "method": "color_coding",
+    "recall": 0.8794326241134752,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 2.03311377,
+    "candidates_examined": 3623652,
+    "domains": [
+      240,
+      239,
+      239,
+      240
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1059047,
+    "method": "adaptive_confirmed",
+    "recall": 0.8936170212765957,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 0.6014297250003438,
+    "candidates_examined": 1296895,
+    "domains": [
+      240,
+      239,
+      239,
+      240
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 8,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1059047,
+    "method": "adaptive_domain250",
+    "recall": 0.8936170212765957,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 0.5997277510000458,
+    "candidates_examined": 1296895,
+    "domains": [
+      240,
+      239,
+      239,
+      240
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 963044,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.8105152649995944,
+    "candidates_examined": 2240971,
+    "domains": [
+      284,
+      275,
+      275,
+      284
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 963044,
+    "method": "color_coding",
+    "recall": 0.8456486042692939,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 4.200354545999744,
+    "candidates_examined": 6904243,
+    "domains": [
+      284,
+      275,
+      275,
+      284
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 963044,
+    "method": "adaptive_confirmed",
+    "recall": 0.8784893267651889,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 1.00959451000017,
+    "candidates_examined": 2200735,
+    "domains": [
+      284,
+      275,
+      275,
+      284
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 0,
+    "seed": 963044,
+    "method": "adaptive_domain250",
+    "recall": 0.9704433497536946,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 1.8393953790000523,
+    "candidates_examined": 4206443,
+    "domains": [
+      284,
+      275,
+      275,
+      284
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1063047,
+    "method": "exact",
+    "recall": 1.0,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 0.7932141670003148,
+    "candidates_examined": 2274108,
+    "domains": [
+      276,
+      280,
+      280,
+      276
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1063047,
+    "method": "color_coding",
+    "recall": 0.8661290322580645,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 4.123116042999754,
+    "candidates_examined": 6963148,
+    "domains": [
+      276,
+      280,
+      280,
+      276
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1063047,
+    "method": "adaptive_confirmed",
+    "recall": 0.853225806451613,
+    "planted_recall": 0.6666666666666666,
+    "precision": 1.0,
+    "time_sec": 1.0909311359996536,
+    "candidates_examined": 2323780,
+    "domains": [
+      276,
+      280,
+      280,
+      276
+    ]
+  },
+  {
+    "graph_model": "barabasi_albert",
+    "degree": 12,
+    "n": 300,
+    "repeat": 1,
+    "seed": 1063047,
+    "method": "adaptive_domain250",
+    "recall": 0.9629032258064516,
+    "planted_recall": 1.0,
+    "precision": 1.0,
+    "time_sec": 1.8125236430000768,
+    "candidates_examined": 4096191,
+    "domains": [
+      276,
+      280,
+      280,
+      276
+    ]
+  }
+]
